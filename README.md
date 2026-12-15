@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Craveo Project Overview"/>
 
 <a href="https://github.com/Heisenbergishere/Craveo"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=800&color=00FF9C¢er=true&vCenter=true&width=780&height=42&lines=Craveo+%E2%80%94+Full-Stack+Food+Delivery+Platform;End-to-End+Menu%2C+Real-Time+Cart%2C+Stripe+Checkout+%26+Admin+Panel;Clean+Architecture+%C2%B7+Automated+Setup+%C2%B7+Production+Ready" alt="Craveo animated summary"/></a>
 
